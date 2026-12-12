@@ -79,14 +79,16 @@ export default function Hero() {
               Découvrir mes projets
               <ArrowRight className="transition-transform duration-200 group-hover:translate-x-0.5" />
             </a>
-            <a
-              href={`${import.meta.env.BASE_URL}${profile.cv}`}
-              download
-              className="group inline-flex items-center gap-2 rounded-lg border border-night/15 bg-white px-5 py-3 text-sm font-semibold text-night transition-colors duration-200 hover:border-electric hover:text-electric"
-            >
-              <Download className="transition-transform duration-200 group-hover:translate-y-0.5" />
-              Télécharger mon CV
-            </a>
+            {profile.cv && (
+              <a
+                href={`${import.meta.env.BASE_URL}${profile.cv}`}
+                download
+                className="group inline-flex items-center gap-2 rounded-lg border border-night/15 bg-white px-5 py-3 text-sm font-semibold text-night transition-colors duration-200 hover:border-electric hover:text-electric"
+              >
+                <Download className="transition-transform duration-200 group-hover:translate-y-0.5" />
+                Télécharger mon CV
+              </a>
+            )}
             <a
               href="#/contact"
               className="inline-flex items-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold text-night underline-offset-4 transition-colors duration-200 hover:text-electric hover:underline"
