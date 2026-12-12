@@ -1,6 +1,7 @@
 export const profile = {
   firstName: "Ugo",
   lastName: "Li",
+  cv: null,
   role: "Étudiant en BTS SIO",
   tagline: "Étudiant en BTS SIO, passionné par l'informatique et les nouvelles technologies.",
   intro:
