@@ -7,7 +7,9 @@ const path = (id) => (id === "accueil" ? "/" : `/${id}`);
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const { pathname } = useLocation();
-  useEffect(() => setOpen(false), [pathname]); // ferme le menu mobile après un clic
+  useEffect(() => {
+  setOpen(false); // ferme le menu mobile après un clic
+  }, [pathname]);
 
   const linkClass = ({ isActive }) =>
     `rounded-md px-3 py-2 text-sm transition-colors ${
