@@ -1,13 +1,12 @@
 export const profile = {
   firstName: "Ugo",
   lastName: "Li",
-  cv: null,
   role: "Étudiant en BTS SIO",
   tagline: "Étudiant en BTS SIO, passionné par l'informatique et les nouvelles technologies.",
   intro:
     "Issu d'un bac pro Cybersécurité, Informatique et Réseaux, j'aime relever des défis techniques, du réseau au matériel en passant par le code.",
   photo: null,              // plus tard : placer la photo dans /public puis écrire "/photo.jpg"
-  cv: "/cv.pdf",            // placer votre CV dans /public/cv.pdf
+  cv: null,            // placer votre CV dans /public/cv.pdf
   email: "ugoli208@gmail.com",
   github: "https://github.com/Ugo-Li",
   linkedin: "https://www.linkedin.com/in/ugo-li-84778335b/",
