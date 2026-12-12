@@ -8,7 +8,7 @@ export default function Footer() {
         <p>
           © {new Date().getFullYear()} {profile.firstName} {profile.lastName} · Conçu et développé avec React & Tailwind CSS
         </p>
-        <a href="#accueil" className="group inline-flex items-center gap-1.5 font-medium text-night hover:text-electric">
+        <a href="#/" className="group inline-flex items-center gap-1.5 font-medium text-night hover:text-electric">
           Haut de page
           <ArrowUp width={16} height={16} className="transition-transform group-hover:-translate-y-0.5" />
         </a>
