@@ -1,0 +1,15 @@
+# Dependabot propose automatiquement des mises à jour quand une dépendance
+# a une nouvelle version ou une faille de sécurité connue.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5

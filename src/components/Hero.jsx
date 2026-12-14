@@ -1,4 +1,4 @@
-import { education, profile, skills } from "../data/portfolio";
+import { education, experiences, profile, projects, skills } from "../data/portfolio";
 import { ArrowRight, Download } from "./Icons";
 import Reveal from "./Reveal";
 
@@ -25,7 +25,7 @@ function Terminal() {
 
   return (
     <div
-      className="w-full max-w-md rounded-xl border border-night-2 bg-night shadow-[0_24px_60px_-30px_rgba(14,26,47,0.6)]"
+      className="w-full max-w-md rounded-xl border border-night-2 bg-night shadow-[0_30px_70px_-30px_rgba(14,26,47,0.7)] ring-1 ring-white/5"
       aria-hidden="true"
     >
       <div className="flex items-center gap-1.5 border-b border-white/10 px-4 py-3">
@@ -51,21 +51,31 @@ function Terminal() {
   );
 }
 
+// Chiffres clés, calculés à partir des données du portfolio
+const stats = [
+  { value: projects.items.length, label: "projets réalisés", href: "#/projets" },
+  { value: experiences.items.filter((e) => !e.upcoming).length, label: "stages effectués", href: "#/experiences" },
+  { value: profile.languages.length, label: "langues parlées", href: "#/a-propos" },
+];
+
 export default function Hero() {
   return (
-    <section id="accueil" aria-label="Accueil" className="bg-paper pb-20 pt-28 md:pb-28 md:pt-40">
+    <section id="accueil" aria-label="Accueil" className="hero-bg bg-paper pb-20 pt-14 md:pb-28 md:pt-24">
       <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-12">
         <Reveal className="lg:col-span-7">
           {profile.availability && (
-            <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-white px-3 py-1 text-xs font-medium text-ink">
-              <span className="h-2 w-2 rounded-full bg-mint" aria-hidden="true" />
+            <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-white px-3 py-1 text-xs font-medium text-ink shadow-sm">
+              <span className="relative flex h-2 w-2" aria-hidden="true">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-mint opacity-60" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-mint" />
+              </span>
               {profile.availability}
             </p>
           )}
 
           <p className="font-mono text-sm text-electric">Bonjour, je suis</p>
-          <h1 className="mt-2 text-4xl font-extrabold leading-[1.1] tracking-tight text-night sm:text-5xl">
-            {profile.firstName} <span className="text-electric">{profile.lastName}</span>
+          <h1 className="mt-2 text-5xl font-extrabold leading-[1.05] tracking-tight text-night sm:text-6xl">
+            {profile.firstName} <span className="text-gradient">{profile.lastName}</span>
           </h1>
 
           <p className="mt-5 max-w-xl text-lg font-medium leading-relaxed text-ink">{profile.tagline}</p>
@@ -74,7 +84,7 @@ export default function Hero() {
           <div className="mt-9 flex flex-wrap gap-3">
             <a
               href="#/projets"
-              className="group inline-flex items-center gap-2 rounded-lg bg-night px-5 py-3 text-sm font-semibold text-paper transition-colors duration-200 hover:bg-electric"
+              className="group inline-flex items-center gap-2 rounded-lg bg-night px-5 py-3 text-sm font-semibold text-paper shadow-[0_12px_30px_-14px_rgba(14,26,47,0.7)] transition-colors duration-200 hover:bg-electric"
             >
               Découvrir mes projets
               <ArrowRight className="transition-transform duration-200 group-hover:translate-x-0.5" />
@@ -91,7 +101,7 @@ export default function Hero() {
             )}
             <a
               href="#/contact"
-              className="inline-flex items-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold text-night underline-offset-4 transition-colors duration-200 hover:text-electric hover:underline"
+              className="inline-flex items-center gap-2 rounded-lg border border-night/15 bg-white/70 px-5 py-3 text-sm font-semibold text-night transition-colors duration-200 hover:border-electric hover:text-electric"
             >
               Me contacter
             </a>
@@ -101,6 +111,25 @@ export default function Hero() {
         <Reveal delay={150} className="flex justify-center lg:col-span-5 lg:justify-end">
           <Terminal />
         </Reveal>
+      </div>
+
+      <div className="mx-auto mt-16 max-w-6xl px-5 sm:px-8 md:mt-24">
+        <ul className="grid gap-4 sm:grid-cols-3">
+          {stats.map((s, i) => (
+            <Reveal as="li" key={s.label} delay={200 + i * 80}>
+              <a
+                href={s.href}
+                className="card-lift group flex items-center justify-between rounded-xl border border-line bg-white/80 p-5 backdrop-blur-sm"
+              >
+                <span>
+                  <span className="block text-3xl font-extrabold tracking-tight text-night">{s.value}</span>
+                  <span className="mt-1 block text-sm text-muted">{s.label}</span>
+                </span>
+                <ArrowRight className="text-muted transition-[transform,color] duration-200 group-hover:translate-x-0.5 group-hover:text-electric" />
+              </a>
+            </Reveal>
+          ))}
+        </ul>
       </div>
     </section>
   );
