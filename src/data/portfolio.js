@@ -114,18 +114,18 @@ export const projects = {
       id: "qcm-langues",
       name: "Application web de QCM interactif",
       slug: "qcm-langues",
-      category: "Projet de stage — K&A Formation",
+      category: "Projet de stage",
       image: null, // ex. "projets/qcm.png" (capture d'écran dans /public/projets/)
       description:
-        "Application web de QCM conçue et développée pendant mon stage chez K&A Formation, un centre de formation en langues. Elle permet d'évaluer le niveau des clients grâce à des questionnaires, des points et un classement.",
+        "Application web de QCM conçue et développée pendant mon stage dans un centre de formation en langues. Elle permet d'évaluer le niveau des clients grâce à des questionnaires, des points et un classement. La version publiée sur GitHub est anonymisée (données d'exemple).",
       objectives: [
         "Architecture client/serveur en PHP avec une API et une base de données MySQL",
         "Questions à choix unique ou multiple, avec images",
-        "Tableau de bord administrateur sécurisé pour ajouter, modifier et supprimer les questions",
+        "Tableau de bord administrateur pour ajouter, modifier et supprimer les questions",
         "Système de points et classement pour évaluer le niveau des clients",
       ],
       tech: ["PHP", "API", "MySQL", "HTML/CSS", "WampServer"],
-      github: null, // à ajouter quand le dépôt sera créé
+      github: "https://github.com/Ugo-Li/QCM-languge",
       demo: null,
     },
     {
