@@ -1,0 +1,7 @@
+import { tpGroups } from "../data/portfolio";
+import Reveal from "./Reveal";
+import Section from "./Section";
+import Tag from "./Tag";
+export default function TPs() {
+ return <Section id="tp" index={9} label="Travaux pratiques" title="Apprendre en pratiquant" intro="Une sélection de travaux réalisés pendant ma formation, présentés par langage et par notions travaillées." tone="white"><div className="space-y-12">{tpGroups.map((group, gi) => <div key={group.id}><Reveal className="mb-5 flex flex-wrap items-end justify-between gap-3"><div><p className="font-mono text-xs uppercase tracking-[0.16em] text-electric">{String(gi + 1).padStart(2, "0")} / {group.language}</p><h3 className="mt-1 text-2xl font-bold text-night dark:text-paper">{group.title}</h3></div><span className="font-mono text-xs text-muted dark:text-slate-300">{group.items.length} thèmes</span></Reveal><div className="grid gap-4 md:grid-cols-2">{group.items.map((item, i) => <Reveal key={item.title} delay={i * 45} className="rounded-xl border border-line dark:border-slate-700 bg-paper dark:bg-night p-5 transition-shadow hover:shadow-lg"><h4 className="font-bold text-night dark:text-paper">{item.title}</h4><p className="mt-2 text-sm leading-relaxed text-muted dark:text-slate-300">{item.description}</p><div className="mt-4 flex flex-wrap gap-1.5">{item.notions.map((notion) => <Tag key={notion} tone="violet">{notion}</Tag>)}</div></Reveal>)}</div></div>)}</div></Section>;
+}
