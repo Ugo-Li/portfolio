@@ -5,13 +5,14 @@ export const profile = {
   tagline: "Étudiant en BTS SIO, passionné par l'informatique et les nouvelles technologies.",
   intro:
     "Issu d'un bac pro Cybersécurité, Informatique et Réseaux, j'aime relever des défis techniques, du réseau au matériel en passant par le code.",
-  photo: null,              // plus tard : placer la photo dans /public puis écrire "/photo.jpg"
-  cv: null,            // placer votre CV dans /public/cv.pdf
+  photo: null,              // plus tard : placer la photo dans /public puis écrire "photo.jpg"
+  cv: null,                 // déposer le CV dans /public/cv.pdf puis écrire : cv: "cv.pdf"
   email: "ugoli208@gmail.com",
   github: "https://github.com/Ugo-Li",
   linkedin: "https://www.linkedin.com/in/ugo-li-84778335b/",
   location: "Levallois-Perret, France",
   availability: "Recherche un stage / une alternance",
+  languages: ["Français", "Anglais", "Chinois"],
   formspreeId: "",
 };
 
@@ -28,7 +29,7 @@ export const about = {
     "Trouver une alternance ou un stage pour progresser en entreprise",
     "Choisir ma spécialité entre SISR et SLAM",
   ],
-  interests: ["Hardware et montage de PC", "Réseaux", "Cybersécurité", "Jeux vidéo", "Intelligence artificielle"],
+  interests: ["Hardware et montage de PC", "Réseaux", "Cybersécurité", "Jeux vidéo", "Intelligence artificielle", "Langues : français, anglais, chinois"],
 };
 
 export const education = {
@@ -77,7 +78,7 @@ export const skills = {
   categories: [
     { id: "lang", title: "Langages de programmation", items: [
       { name: "Python", level: 1 },
-      { name: "PHP", level: 1 },
+      { name: "PHP", level: 2 },
       { name: "C++", level: 1 },
     ] },
     { id: "web", title: "Développement web", items: [
@@ -111,19 +112,20 @@ export const projects = {
   items: [
     {
       id: "qcm-langues",
-      name: "Plateforme de QCM pour un organisme de formation",
+      name: "Application web de QCM interactif",
       slug: "qcm-langues",
       category: "Projet de stage",
-      image: null, // ex. "/projets/qcm.png"
+      image: null, // ex. "projets/qcm.png" (capture d'écran dans /public/projets/)
       description:
-        "Application web de QCM réalisée en stage pour une entreprise qui vend des formations en langues. Elle permet d'évaluer le niveau des clients.",
+        "Application web de QCM conçue et développée pendant mon stage dans un centre de formation en langues. Elle permet d'évaluer le niveau des clients grâce à des questionnaires, des points et un classement. La version publiée sur GitHub est anonymisée (données d'exemple).",
       objectives: [
-        "Évaluer le niveau des clients grâce à un système de points et un classement",
-        "Gérer des questions à choix unique ou multiple, avec images",
-        "Proposer une interface d'administration pour ajouter, modifier et supprimer les questions",
+        "Architecture client/serveur en PHP avec une API et une base de données MySQL",
+        "Questions à choix unique ou multiple, avec images",
+        "Tableau de bord administrateur pour ajouter, modifier et supprimer les questions",
+        "Système de points et classement pour évaluer le niveau des clients",
       ],
-      tech: ["PHP", "MySQL", "HTML/CSS", "WampServer"],
-      github: null, // à ajouter quand le dépôt sera créé
+      tech: ["PHP", "API", "MySQL", "HTML/CSS", "WampServer"],
+      github: "https://github.com/Ugo-Li/QCM-languge",
       demo: null,
     },
     {
@@ -133,10 +135,10 @@ export const projects = {
       category: "Personnel",
       image: null,
       description: "Ce portfolio, conçu pour présenter mon parcours, mes compétences et mes projets.",
-      objectives: ["Présenter mon parcours de façon claire", "Découvrir React, Vite et Tailwind CSS"],
-      tech: ["React", "Vite", "Tailwind CSS"],
-      github: null,
-      demo: null,
+      objectives: ["Présenter mon parcours de façon claire", "Découvrir React, Vite et Tailwind CSS", "Déployer automatiquement avec GitHub Actions et GitHub Pages"],
+      tech: ["React", "Vite", "Tailwind CSS", "GitHub Pages"],
+      github: "https://github.com/Ugo-Li/portfolio",
+      demo: "https://ugo-li.github.io/portfolio/",
     },
   ],
 };
@@ -152,8 +154,25 @@ export const experiences = {
       start: "24/05/2027",
       end: "25/06/2027",
       duration: "5 semaines",
+      upcoming: true,
       missions: ["À compléter après le stage"],
       skills: [],
+    },
+    {
+      id: "ka-formation",
+      title: "Stage — développement d'une application web de QCM",
+      company: "K&A Formation",
+      location: "Paris 2e",
+      start: "27/10/2025",
+      end: "20/12/2025",
+      duration: "8 semaines",
+      missions: [
+        "Conception et développement d'une application web de QCM interactif pour un centre de formation",
+        "Création d'une architecture client/serveur en PHP et mise en place d'une API",
+        "Connexion à une base de données MySQL",
+        "Développement d'un tableau de bord administrateur sécurisé",
+      ],
+      skills: ["PHP", "API", "MySQL", "Sécurité web", "Gestion de projet"],
     },
     {
       id: "accor",

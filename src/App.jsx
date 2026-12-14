@@ -15,7 +15,7 @@ import Contact from "./components/Contact";
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
-  window.scrollTo(0, 0);
+    window.scrollTo(0, 0);
   }, [pathname]);
   return null;
 }
@@ -23,8 +23,15 @@ function ScrollToTop() {
 function Layout() {
   return (
     <>
+      <a
+        href="#contenu"
+        onClick={(e) => { e.preventDefault(); document.getElementById("contenu")?.focus(); }}
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-night focus:px-4 focus:py-2 focus:text-white"
+      >
+        Aller au contenu
+      </a>
       <Navbar />
-      <main className="min-h-screen pt-20">
+      <main id="contenu" tabIndex={-1} className="min-h-screen pt-20 outline-none">
         <Outlet />
       </main>
       <Footer />
@@ -34,10 +41,16 @@ function Layout() {
 
 function NotFound() {
   return (
-    <div className="mx-auto max-w-3xl px-6 py-32 text-center">
-      <p className="font-mono text-sm opacity-60">erreur 404</p>
-      <h1 className="mt-2 text-2xl font-semibold">Cette page n'existe pas.</h1>
-      <a href="#/" className="mt-6 inline-block underline">Retour à l'accueil</a>
+    <div className="mx-auto flex max-w-3xl flex-col items-center px-6 py-32 text-center">
+      <p className="font-mono text-7xl font-bold text-electric">404</p>
+      <h1 className="mt-4 text-2xl font-bold text-night">Cette page n'existe pas.</h1>
+      <p className="mt-2 text-muted">L'adresse est peut-être mal saisie, ou la page a été déplacée.</p>
+      <a
+        href="#/"
+        className="mt-8 inline-flex items-center rounded-lg bg-night px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-electric"
+      >
+        Retour à l'accueil
+      </a>
     </div>
   );
 }
