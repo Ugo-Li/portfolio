@@ -1,5 +1,5 @@
 import { education, profile, skills } from "../data/portfolio";
-import { ArrowRight, Download, Pin } from "./Icons";
+import { ArrowRight, Download } from "./Icons";
 import Reveal from "./Reveal";
 
 const clean = (s) => s.replace(/^Exemple : /, "");
@@ -96,11 +96,6 @@ export default function Hero() {
               Me contacter
             </a>
           </div>
-
-          <p className="mt-8 flex items-center gap-2 text-sm text-muted">
-            <Pin width={16} height={16} />
-            {profile.location}
-          </p>
         </Reveal>
 
         <Reveal delay={150} className="flex justify-center lg:col-span-5 lg:justify-end">
