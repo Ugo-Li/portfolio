@@ -25,6 +25,8 @@ const formations = [
   { level: "Mastère", title: "Expert IT et cybersécurité", text: "Sécurité des infrastructures, systèmes et réseaux.", items: ["Audit de sécurité", "Protection des infrastructures", "Gestion des risques IT"] },
 ];
 
+const VIDEO_ID = "yhCh6bdtHec";
+
 const card = "rounded-xl border border-line dark:border-slate-700 bg-white dark:bg-night-2";
 const tag = "inline-block rounded-full bg-lilac px-3 py-1 font-mono text-[0.65rem] font-semibold uppercase tracking-wider text-electric";
 
@@ -49,6 +51,28 @@ export default function School() {
           <p className="mt-4 text-sm leading-relaxed text-muted">{bts.description}</p>
         </Reveal>
       </div>
+
+      {/* Vidéo */}
+      <Reveal className={`${card} mt-5 p-7`}>
+        <span className={tag}>Visite du campus</span>
+        <h3 className="mt-4 text-2xl font-bold text-night">Découvrez l’IRIS en vidéo</h3>
+        <p className="mt-2 text-sm text-muted">Découvrez le campus, les espaces de travail et l’environnement étudiant de l’école.</p>
+        <div className="mt-5 aspect-video w-full overflow-hidden rounded-lg border border-line dark:border-slate-700 bg-black">
+          <iframe
+            className="h-full w-full"
+            src={`https://www.youtube-nocookie.com/embed/${VIDEO_ID}`}
+            title="Visite des locaux de l’école IRIS Paris"
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+          />
+        </div>
+        <p className="mt-3 text-xs text-muted">
+          Vidéo de présentation du campus IRIS Paris.{" "}
+          <a className="font-semibold text-electric underline" href={`https://www.youtube.com/watch?v=${VIDEO_ID}`} target="_blank" rel="noopener noreferrer">Voir sur YouTube</a>
+        </p>
+      </Reveal>
 
       {/* Domaines */}
       <ul className="mt-5 grid grid-cols-2 gap-4 md:grid-cols-4">
