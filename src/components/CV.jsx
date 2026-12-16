@@ -37,7 +37,7 @@ export default function CV() {
         <a href="#/" className="cv-btn cv-btn-ghost">← Retour au portfolio</a>
         <button type="button" className="cv-btn" onClick={() => window.print()}>Imprimer / Enregistrer en PDF</button>
       </div>
-      <article className="cv-sheet">
+      <article className="cv-sheet" id="cv-sheet">
         <aside className="cv-side">
           <img src={photo} alt={`Portrait de ${profile.firstName} ${profile.lastName}`} className="cv-photo" onError={(e) => { e.currentTarget.style.display = "none"; }} />
 
@@ -65,9 +65,9 @@ export default function CV() {
 
           <SideBlock title="Langues">
             <ul className="cv-side-list">
-              <li>Français <em>langue maternelle</em></li>
-              <li>Anglais</li>
-              <li>Chinois</li>
+              <li>Français <em>Langue maternelle</em></li>
+              <li>Anglais <em>Niveau scolaire, je me débrouille</em></li>
+              <li>Chinois <em>Compréhension partielle</em></li>
             </ul>
           </SideBlock>
 
@@ -84,21 +84,21 @@ export default function CV() {
 
         <div className="cv-main">
           <header className="cv-header">
-            <h1>{profile.firstName} <span>{profile.lastName}</span></h1>
-            <p className="cv-role">Étudiant en BTS SIO — option SISR</p>
+            <h1>{profile.firstName} <span className="cv-name-grad">{profile.lastName}</span></h1>
+            <p className="cv-role">Étudiant en BTS SIO — 1re année</p>
             <p className="cv-rhythm">Recherche une alternance · {profile.alternanceRhythm}</p>
           </header>
 
           <Block title="Profil">
             <p>
-              Étudiant en 1re année de BTS SIO à l'IRIS (Paris 17e), titulaire d'un bac pro CIEL (Cybersécurité, Informatique et Réseaux, Électronique). Je m'oriente vers l'option SISR : réseaux, systèmes et sécurité. Passionné de hardware et d'infrastructure, je recherche une alternance pour progresser en entreprise.
+              Étudiant en 1re année de BTS SIO à l'IRIS (Paris 17e), titulaire d'un bac pro CIEL (Cybersécurité, Informatique et Réseaux, Électronique). Je découvre le développement et les réseaux avant de choisir mon option. Passionné de hardware et d'informatique, je recherche une alternance pour progresser en entreprise.
             </p>
           </Block>
 
           <Block title="Formation">
             <ul className="cv-timeline">
               <li>
-                <p className="cv-row"><strong>BTS SIO (option SISR visée)</strong><span className="cv-date">2026 — 2028</span></p>
+                <p className="cv-row"><strong>BTS SIO — 1re année</strong><span className="cv-date">2026 — 2028</span></p>
                 <p className="cv-sub">IRIS, École supérieure d'informatique, Paris</p>
               </li>
               <li>
