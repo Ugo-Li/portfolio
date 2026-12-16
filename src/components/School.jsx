@@ -38,7 +38,7 @@ export default function School() {
       <div className="grid gap-5 md:grid-cols-5">
         <Reveal className={`${card} p-7 md:col-span-3`}>
           <span className={tag}>Notre établissement</span>
-          <h3 className="mt-4 text-3xl font-extrabold leading-tight text-night">Bienvenue à <span className="text-gradient">l’école IRIS</span> Paris 17e</h3>
+          <h3 className="mt-4 text-3xl font-extrabold leading-tight text-night">Bienvenue à <span className="text-electric">l’école IRIS</span> Paris 17e</h3>
           <p className="mt-4 leading-relaxed text-muted">IRIS est une école supérieure privée spécialisée dans les métiers de l’informatique, du numérique, du développement et de la cybersécurité. Un environnement tourné vers l’innovation, la pratique et la professionnalisation.</p>
           <p className="mt-3 leading-relaxed text-muted">La pédagogie met l’accent sur la pratique, les projets concrets et la proximité avec le monde professionnel.</p>
           <p className="mt-5 text-sm font-medium text-ink">📍 6-8 Impasse des 2 Cousins, 75017 Paris</p>
