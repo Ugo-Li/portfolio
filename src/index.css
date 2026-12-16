@@ -25,3 +25,8 @@ body { background: var(--color-paper); color: var(--color-ink); font-family: var
 .card-lift:hover { transform: translateY(-3px); border-color: rgba(47, 91, 234, 0.35); box-shadow: 0 18px 40px -26px rgba(14, 26, 47, 0.45); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .reveal { opacity: 1; transform: none; transition: none; } .caret { animation: none; } .page-enter { animation: none; } .card-lift:hover { transform: none; } *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
 html.dark { color-scheme: dark; --color-paper:#101827; --color-ink:#e4e9f2; --color-muted:#a6b0c2; --color-line:#344155; --color-night:#080f1b; --color-night-2:#1b2940; --color-lilac:#29314b; --color-electric:#88a5ff; --color-electric-dark:#7595f6; }
+/* Keep semantic foreground colors legible across all pages in the dark theme. */
+html.dark body { color: #e4e9f2; }
+html.dark [class*="text-night"], html.dark [class*="text-ink"] { color: #e4e9f2 !important; }
+html.dark [class*="text-muted"], html.dark [class*="text-slate-300"] { color: #b8c2d3 !important; }
+html.dark [class*="text-electric"] { color: #9bb3ff !important; }
