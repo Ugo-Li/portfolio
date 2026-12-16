@@ -30,3 +30,15 @@ html.dark body { color: #e4e9f2; }
 html.dark [class*="text-night"], html.dark [class*="text-ink"] { color: #e4e9f2 !important; }
 html.dark [class*="text-muted"], html.dark [class*="text-slate-300"] { color: #b8c2d3 !important; }
 html.dark [class*="text-electric"] { color: #9bb3ff !important; }
+/* En mode sombre, --color-paper devient le fond sombre : tout texte "paper" doit rester clair. */
+html.dark [class*="text-paper"] { color: #f1f4f9 !important; }
+html.dark .text-paper\/90 { color: rgb(241 244 249 / 0.9) !important; }
+html.dark .text-paper\/80 { color: rgb(241 244 249 / 0.8) !important; }
+html.dark .text-paper\/70 { color: rgb(241 244 249 / 0.7) !important; }
+html.dark .text-paper\/60 { color: rgb(241 244 249 / 0.65) !important; }
+html.dark .text-paper\/55 { color: rgb(241 244 249 / 0.62) !important; }
+html.dark .text-paper\/50 { color: rgb(241 244 249 / 0.6) !important; }
+html.dark .text-paper\/40 { color: rgb(241 244 249 / 0.5) !important; }
+html.dark [class*="hover:text-electric"]:hover { color: #9bb3ff !important; }
+/* Le terminal et les blocs de code ont toujours un fond sombre : texte clair dans les deux thèmes. */
+.bg-night [class*="text-paper"] { color: rgb(247 245 240 / 0.9); }
