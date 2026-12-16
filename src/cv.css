@@ -1,0 +1,32 @@
+.cv-page-wrap{padding:1.5rem 1rem 4rem;background:#e5e7eb}
+.dark .cv-page-wrap{background:#0f172a}
+.cv-toolbar{display:flex;gap:.75rem;justify-content:center;margin:0 auto 1rem;max-width:210mm;flex-wrap:wrap}
+.cv-btn{background:#0f172a;color:#fff;border:0;border-radius:.5rem;padding:.6rem 1.1rem;font-size:.875rem;font-weight:600;cursor:pointer;text-decoration:none}
+.cv-btn:hover{background:#2563eb}
+.cv-btn-ghost{background:#fff;color:#0f172a;border:1px solid #cbd5e1}
+.cv-btn-ghost:hover{background:#f1f5f9}
+.cv-sheet{background:#fff;color:#111827;width:210mm;max-width:100%;min-height:297mm;margin:0 auto;padding:12mm 14mm;box-shadow:0 4px 24px rgba(0,0,0,.15);font-size:10.5pt;line-height:1.4}
+.cv-header{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;border-bottom:2px solid #2563eb;padding-bottom:10px}
+.cv-photo{width:28mm;height:35mm;object-fit:cover;border-radius:4px}
+.cv-head-text h1{font-size:22pt;line-height:1.1;margin:0;color:#0f172a}
+.cv-role{margin:4px 0 0;font-weight:600;color:#2563eb}
+.cv-rhythm{margin:2px 0 0;font-size:9.5pt;color:#475569}
+.cv-contact{list-style:none;margin:0;padding:0;font-size:9pt;text-align:right;color:#1f2937}
+.cv-block{margin-top:10px}
+.cv-title{font-size:11pt;text-transform:uppercase;letter-spacing:.08em;color:#2563eb;border-bottom:1px solid #cbd5e1;padding-bottom:2px;margin:0 0 5px}
+.cv-title-sub{margin-top:8px}
+.cv-list{margin:0;padding-left:16px}
+.cv-list li{margin:1px 0}
+.cv-date{float:right;color:#475569;font-size:9.5pt}
+.cv-exp{margin-bottom:6px}
+.cv-exp-head{margin:0 0 1px}
+.cv-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cv-block p{margin:0}
+@media (max-width:700px){.cv-sheet{padding:10mm 6mm}.cv-header{grid-template-columns:1fr}.cv-contact{text-align:left}.cv-cols{grid-template-columns:1fr}}
+@media print{
+  @page{size:A4;margin:0}
+  body *{visibility:hidden}
+  .cv-sheet,.cv-sheet *{visibility:visible}
+  .cv-sheet{position:absolute;left:0;top:0;width:210mm;min-height:auto;box-shadow:none;margin:0}
+  .no-print{display:none!important}
+}
