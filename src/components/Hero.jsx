@@ -3,6 +3,15 @@ import Reveal from "./Reveal";
 
 const interests = ["Réseaux", "Cybersécurité", "Hardware", "Développement web"];
 
+const quick = [
+  { label: "Formation", value: "BTS SIO, 1re année" },
+  { label: "École", value: "IRIS, Paris 17e" },
+  { label: "Prochain stage", value: "24 mai au 25 juin 2027" },
+  { label: "Ville", value: "Levallois-Perret" },
+];
+
+const card = "rounded-xl border border-line dark:border-slate-700 bg-white dark:bg-night-2";
+
 export default function Hero() {
   return (
     <section id="accueil" aria-label="Accueil" className="hero-bg bg-paper dark:bg-night pb-16 pt-14 md:pb-20 md:pt-20">
@@ -20,6 +29,17 @@ export default function Hero() {
             <a href="#/contact" className="inline-flex items-center rounded-md border border-line dark:border-slate-700 px-5 py-3 text-sm font-semibold text-night dark:text-paper transition-colors hover:border-electric hover:text-electric">Me contacter</a>
           </div>
           <p className="mt-6 flex gap-5 text-sm"><a href={profile.github} target="_blank" rel="noopener noreferrer" className="text-muted underline underline-offset-4 hover:text-electric">GitHub<span className="sr-only"> (nouvel onglet)</span></a><a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="text-muted underline underline-offset-4 hover:text-electric">LinkedIn<span className="sr-only"> (nouvel onglet)</span></a></p>
+        </Reveal>
+
+        <Reveal delay={100} className="mt-12">
+          <dl className="grid grid-cols-2 gap-4 md:grid-cols-4">
+            {quick.map((q) => (
+              <div key={q.label} className={`${card} p-5`}>
+                <dt className="font-mono text-xs uppercase tracking-wider text-muted dark:text-slate-300">{q.label}</dt>
+                <dd className="mt-2 font-semibold text-night dark:text-paper">{q.value}</dd>
+              </div>
+            ))}
+          </dl>
         </Reveal>
       </div>
     </section>
