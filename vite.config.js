@@ -11,6 +11,7 @@ const csp = [
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
   "img-src 'self' data:",
+  "frame-src https://www.youtube-nocookie.com",
   "connect-src 'self' https://formspree.io https://godbolt.org https://wandbox.org",
   "form-action 'self' https://formspree.io",
   "base-uri 'self'",
