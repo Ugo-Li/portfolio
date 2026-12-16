@@ -10,7 +10,7 @@ export default function Hero() {
         <Reveal className="w-full">
           <p className="mb-3 text-sm font-medium text-muted dark:text-slate-300">BTS SIO · 1re année · IRIS, Paris 17e</p>
           <h1 className="text-5xl font-bold leading-tight tracking-tight text-night dark:text-paper sm:text-6xl">Bonjour, je suis {profile.firstName} {profile.lastName}.</h1>
-          <p className="mt-6 max-w-3xl text-xl leading-relaxed text-ink dark:text-paper">Je suis étudiant en BTS SIO en alternance, avec trois jours en entreprise et deux jours à l’école.</p>
+          <p className="mt-6 max-w-3xl text-xl leading-relaxed text-ink dark:text-paper">Je suis étudiant en BTS SIO en formation initiale. Si une entreprise souhaite me prendre en alternance, le rythme est de trois jours en entreprise et deux jours à l’école.</p>
           <p className="mt-4 max-w-3xl leading-relaxed text-muted dark:text-slate-300">Après un bac professionnel Cybersécurité, Informatique et Réseaux, je poursuis ma formation à l’IRIS. Je m’intéresse aux réseaux, à la cybersécurité, au matériel et au développement web.</p>
           <p className="mt-4 max-w-3xl leading-relaxed text-muted dark:text-slate-300">J’habite à Levallois-Perret. Mon anglais est scolaire et je comprends partiellement le chinois.</p>
           <p className="mt-6 flex flex-wrap gap-x-4 gap-y-2 text-sm text-ink dark:text-paper" aria-label="Centres d’intérêt">{interests.map((interest, index) => <span key={interest}>{index > 0 && <span className="mr-4 text-muted" aria-hidden="true">·</span>}{interest}</span>)}</p>
