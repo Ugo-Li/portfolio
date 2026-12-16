@@ -19,7 +19,7 @@ export default function Footer() {
             </p>
             <p className="mt-1 text-sm font-medium text-electric">{profile.role}</p>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted dark:text-slate-300">
-              {profile.availability}. Rythme d’alternance : {profile.alternanceRhythm}.
+              En formation initiale. Si alternance : {profile.alternanceRhythm}.
             </p>
           </div>
 
