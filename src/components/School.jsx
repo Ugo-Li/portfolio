@@ -1,4 +1,4 @@
-import { education, profile } from "../data/portfolio";
+import { education } from "../data/portfolio";
 import Reveal from "./Reveal";
 import Section from "./Section";
 
@@ -33,7 +33,7 @@ const tag = "inline-block rounded-full bg-lilac px-3 py-1 font-mono text-[0.65re
 export default function School() {
   const { bts } = education;
   return (
-    <Section id="ecole" index={10} label="École" title="Mon école : IRIS Paris" intro="Présentation de mon école, des formations proposées et de l’organisation de mon alternance." tone="paper">
+    <Section id="ecole" index={10} label="École" title="Mon école : IRIS Paris" intro="Présentation de mon école et des formations qu’elle propose." tone="paper">
       {/* Présentation */}
       <div className="grid gap-5 md:grid-cols-5">
         <Reveal className={`${card} p-7 md:col-span-3`}>
@@ -116,18 +116,6 @@ export default function School() {
           </Reveal>
         ))}
       </ul>
-
-      {/* Rythme */}
-      <Reveal className="mt-12 rounded-xl bg-[#0e1a2f] p-7 text-white">
-        <span className="font-mono text-xs uppercase tracking-wider text-violet">Rythme d’alternance</span>
-        <p className="mt-4 text-3xl font-extrabold leading-tight text-white">{profile.alternanceRhythm}</p>
-        <div className="mt-6 flex gap-2" aria-hidden="true">
-          {["Entreprise", "Entreprise", "Entreprise", "École", "École"].map((day, i) => (
-            <span key={i} className={`grid h-12 flex-1 place-items-center rounded-md font-mono text-[0.7rem] text-white ${i < 3 ? "bg-[#2f5bea]" : "bg-white/15"}`}>{day}</span>
-          ))}
-        </div>
-        <p className="mt-4 text-xs text-white/70">Une semaine type, selon l’organisation convenue.</p>
-      </Reveal>
     </Section>
   );
 }
