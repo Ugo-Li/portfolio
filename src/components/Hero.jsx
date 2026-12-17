@@ -1,5 +1,6 @@
 import { profile } from "../data/portfolio";
 import Reveal from "./Reveal";
+import { SectionMarker } from "./Section";
 
 const interests = ["Réseaux", "Cybersécurité", "Hardware", "Développement web"];
 
@@ -16,7 +17,8 @@ export default function Hero() {
   return (
     <section id="accueil" aria-label="Accueil" className="hero-bg bg-paper dark:bg-night pb-16 pt-14 md:pb-20 md:pt-20">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <Reveal className="w-full">
+        <SectionMarker id="accueil" />
+        <Reveal className="mt-6 w-full">
           <p className="mb-3 text-sm font-medium text-muted dark:text-slate-300">BTS SIO · 1re année · IRIS, Paris 17e</p>
           <h1 className="text-5xl font-bold leading-tight tracking-tight text-night dark:text-paper sm:text-6xl">Bonjour, je suis {profile.firstName} {profile.lastName}.</h1>
           <p className="mt-6 max-w-3xl text-xl leading-relaxed text-ink dark:text-paper">Je suis étudiant en BTS SIO en formation initiale. Si une entreprise souhaite me prendre en alternance, le rythme est de trois jours en entreprise et deux jours à l’école.</p>
