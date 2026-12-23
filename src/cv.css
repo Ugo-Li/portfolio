@@ -1,18 +1,59 @@
-.cv-page-wrap{min-height:calc(100vh - 4rem);padding:28px 18px 56px;background:#ececec;color:#222;font-family:Georgia,"Times New Roman",serif}
-.cv-toolbar{display:flex;gap:10px;justify-content:center;margin:0 auto 18px;max-width:210mm;flex-wrap:wrap;font-family:system-ui,sans-serif}
-.cv-btn{background:#222;color:#fff;border:1px solid #222;border-radius:6px;padding:9px 15px;font-size:13px;font-weight:600;cursor:pointer;text-decoration:none}
-.cv-btn:hover{background:#000}.cv-btn-ghost{background:#fff;color:#222;border-color:#ccc}.cv-btn-ghost:hover{background:#f5f5f5;color:#222}
-.cv-sheet{background:#fff;color:#222;width:210mm;max-width:100%;min-height:297mm;margin:0 auto;padding:14mm 16mm;box-shadow:0 8px 30px rgba(0,0,0,.14);font-size:10pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.cv-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-bottom:10px;border-bottom:1px solid #222}
-.cv-header h1{font-size:24pt;line-height:1.1;margin:0;font-weight:700}
-.cv-role{margin:4px 0 0;font-size:11.5pt;font-style:italic}
-.cv-lines{margin:8px 0 0;font-size:9pt;color:#444}
-.cv-photo{width:30mm;height:36mm;object-fit:cover;object-position:top;border:1px solid #bbb;flex-shrink:0}
-.cv-block{margin-top:12px}.cv-block h2{font-size:10.5pt;text-transform:uppercase;letter-spacing:.08em;margin:0 0 5px;padding-bottom:2px;border-bottom:1px solid #ccc;font-weight:700}
-.cv-block p{margin:0}
-.cv-list{list-style:none;margin:0;padding:0}.cv-list li{margin:0 0 6px;break-inside:avoid}
-.cv-row{display:flex;justify-content:space-between;gap:10px}.cv-row span{white-space:nowrap;color:#444}
-.cv-sub{color:#444;font-size:9.2pt}.cv-detail{font-size:9pt;color:#333;margin-top:1px!important}
-.cv-skills{list-style:none;margin:0;padding:0}.cv-skills li{margin:0 0 3px}
-@media(max-width:700px){.cv-page-wrap{padding:16px 10px 32px}.cv-sheet{padding:8mm 6mm;min-height:0}.cv-header{flex-direction:column-reverse}}
-@media print{@page{size:A4;margin:0}html,body,#root{width:210mm!important;margin:0!important;padding:0!important;background:#fff!important}.cv-page-wrap{padding:0!important;margin:0!important;min-height:0!important;background:#fff!important}.cv-toolbar,#root>header,#root>footer,nav,.no-print{display:none!important}main{margin:0!important;padding:0!important;min-height:0!important}.page-enter{animation:none!important}.cv-sheet{width:210mm!important;height:297mm!important;min-height:0!important;max-height:297mm!important;margin:0!important;box-shadow:none!important;overflow:hidden!important;page-break-after:avoid!important}}
+.cv-page-wrap { min-height: calc(100vh - 4rem); padding: 28px 18px 56px; background: #e9e7e1; color: #1b2333; font-family: "Manrope", system-ui, sans-serif; }
+.cv-toolbar { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 0 auto 18px; max-width: 210mm; }
+.cv-btn { background: #1f3a68; color: #fff; border: 1px solid #1f3a68; border-radius: 6px; padding: 9px 15px; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; }
+.cv-btn:hover { background: #162b4e; }
+.cv-btn-ghost { background: #fff; color: #1b2333; border-color: #c9c4b8; }
+.cv-btn-ghost:hover { background: #f7f5f0; }
+
+.cv-sheet { display: flex; flex-direction: column; box-sizing: border-box; width: 210mm; max-width: 100%; min-height: 297mm; margin: 0 auto; background: #fff; color: #1b2333; box-shadow: 0 6px 24px rgba(27, 35, 51, 0.14); font-size: 9.5pt; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.cv-sheet p, .cv-sheet ul { margin: 0; padding: 0; }
+.cv-sheet ul { list-style: none; }
+.cv-sheet a { color: inherit; text-decoration: none; }
+.cv-sheet a:hover { text-decoration: underline; }
+.cv-sheet strong { font-weight: 700; }
+
+.cv-header { display: flex; align-items: center; gap: 9mm; padding: 10mm 14mm; background: #1f3a68; color: #fff; }
+.cv-header h1 { margin: 0; font-size: 28pt; font-weight: 800; line-height: 1.1; letter-spacing: -0.01em; }
+.cv-role { font-size: 13pt; font-weight: 600; }
+.cv-sheet .cv-role { margin-top: 5px; }
+.cv-sheet .cv-search { margin-top: 5px; font-size: 10pt; color: #dce4f2; }
+.cv-photo { flex-shrink: 0; width: 30mm; height: 36mm; object-fit: cover; object-position: top; border-radius: 4px; }
+
+.cv-body { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) 64mm; }
+.cv-main { padding: 8mm 9mm 8mm 14mm; }
+.cv-side { padding: 8mm 8mm; background: #f3f1eb; }
+.cv-block + .cv-block { margin-top: 6mm; }
+.cv-block h2 { margin: 0 0 7px; font-size: 12.5pt; font-weight: 800; line-height: 1.2; color: #1f3a68; }
+
+.cv-list > li + li { margin-top: 9px; }
+.cv-list > li { break-inside: avoid; }
+.cv-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.cv-row span { flex-shrink: 0; white-space: nowrap; font-size: 8.8pt; color: #56607a; }
+.cv-sub { color: #56607a; }
+.cv-detail { font-size: 9pt; }
+.cv-sheet .cv-missions { margin-top: 2px; padding-left: 14px; list-style: disc; font-size: 9pt; }
+
+.cv-facts li { font-size: 9pt; overflow-wrap: anywhere; }
+.cv-facts li + li { margin-top: 6px; }
+.cv-facts-tight li + li { margin-top: 2px; }
+.cv-facts strong { display: block; }
+
+@media screen and (max-width: 700px) {
+  .cv-page-wrap { padding: 16px 10px 32px; }
+  .cv-sheet { min-height: 0; }
+  .cv-header { flex-direction: column; align-items: flex-start; gap: 16px; padding: 24px 20px; }
+  .cv-body { grid-template-columns: minmax(0, 1fr); }
+  .cv-main, .cv-side { padding: 24px 20px; }
+  .cv-row { flex-direction: column; gap: 0; }
+}
+
+@media print {
+  @page { size: A4; margin: 0; }
+  html, body, #root { width: 210mm !important; margin: 0 !important; padding: 0 !important; background: #fff !important; }
+  .cv-page-wrap { padding: 0 !important; margin: 0 !important; min-height: 0 !important; background: #fff !important; }
+  .cv-toolbar, #root > header, #root > footer, nav, .no-print { display: none !important; }
+  main { margin: 0 !important; padding: 0 !important; min-height: 0 !important; }
+  .page-enter { animation: none !important; }
+  /* Un peu moins que 297mm pour éviter une deuxième page blanche. */
+  .cv-sheet { width: 210mm !important; max-width: none !important; min-height: 296mm !important; margin: 0 !important; box-shadow: none !important; }
+}
